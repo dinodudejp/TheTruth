@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>// CONTROVERSY ARCHIVE //</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="scanlines"></div>
+  <div class="container">
+    <header>
+      <pre class="logo">
+╔══════════════════════════════════════╗
+║   CONTROVERSY ARCHIVE SYSTEM v1.0    ║
+║   ACCESSING RESTRICTED DATA STREAMS  ║
+╚══════════════════════════════════════╝
+      </pre>
+      <p class="tagline">> seek the signal beneath the noise_</p>
+    </header>
+
+    <section class="search-section">
+      <div class="input-wrapper">
+        <span class="prompt">root@archive:~$</span>
+        <input type="text" id="topicInput" placeholder="enter target topic..." autocomplete="off" />
+      </div>
+      <button id="searchBtn">[ EXECUTE ]</button>
+    </section>
+
+    <section id="results" class="hidden">
+      <h2 id="topicTitle"></h2>
+      <p class="disclaimer">
+        // WARNING: Data streams may contain conflicting narratives. Cross-reference all sources. Trust nothing.
+      </p>
+
+      <div class="link-grid">
+        <div class="card">
+          <h3>// SEARCH PROTOCOLS</h3>
+          <ul id="searchLinks"></ul>
+        </div>
+        <div class="card">
+          <h3>// ARCHIVE NODES</h3>
+          <ul id="archiveLinks"></ul>
+        </div>
+        <div class="card">
+          <h3>// SIGNAL CHANNELS</h3>
+          <ul id="discussionLinks"></ul>
+        </div>
+      </div>
+
+      <div class="save-section">
+        <h3>// LOCAL MEMORY CORE</h3>
+        <textarea id="notes" placeholder="> inject observations, contradictions, questions..."></textarea>
+        <button id="saveBtn">[ SAVE TO ARCHIVE ]</button>
+      </div>
+    </section>
+
+    <section class="archive-section">
+      <h2>// PERSONAL ARCHIVE</h2>
+      <p class="muted">> entries stored in local browser storage only</p>
+      <div id="archiveList"></div>
+      <div class="archive-actions">
+        <button id="exportBtn">[ EXPORT JSON ]</button>
+        <button id="clearBtn" class="danger">[ WIPE ARCHIVE ]</button>
+      </div>
+    </section>
+
+    <section class="starter-topics">
+      <h2>// KNOWN HOT NODES</h2>
+      <div class="topic-chips" id="starterTopics"></div>
+    </section>
+  </div>
+
+  <footer>
+    <p>> system online // verify everything // the map is not the territory_</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
